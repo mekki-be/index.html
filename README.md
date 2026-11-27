@@ -4,19 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>مكتب تأجير السيارات حنيف أكار | Concessionnaire de véhicules à moteur — Berrechid</title>
-  <meta name="description" content="مكتب تأجير السيارات حنيف أكار — Concessionnaire de véhicules à moteur et location de voitures à Berrechid. Adresse : 7C7H+37F، شارع حاتم الطائي، برشيد (Berrechid). Réservation : 0635250244." />
+  <meta name="description" content="مكتب تأجير السيارات حنيف أكار — Concessionnaire de véhicules à moteur et location de voitures à Berrechid. Adresse : 7C7H+37F، شارع حاتم الطائي، برشيد (Berrechid)." />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://your-site-url.example/" />
   <meta name="theme-color" content="#0B0E14" />
 
   <!-- Open Graph / Social Metadata -->
   <meta property="og:type" content="business.business" />
-  <meta property="og:url" content="https://your-site-url.example/" />
   <meta property="og:title" content="مكتب تأجير السيارات حنيف أكار — Berrechid" />
-  <meta property="og:description" content="Concessionnaire de véhicules à moteur &amp; Location de voitures — 7C7H+37F، شارع حاتم الطائي، Berrechid • Tél : 0635250244." />
+  <meta property="og:description" content="Concessionnaire de véhicules à moteur & Location de voitures — 7C7H+37F، شارع حاتم الطائي، Berrechid." />
   <meta property="og:locale" content="ar_MA" />
   <meta property="og:locale:alternate" content="fr_MA" />
-  <meta property="og:image" content="https://your-site-url.example/Capture%20d%E2%80%99%C3%A9cran_23-11-2026_19173_web.facebook.com.jpeg" />
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630' viewBox='0 0 1200 630'%3E%3Crect width='1200' height='630' fill='%230B0E14'/%3E%3Ccircle cx='600' cy='250' r='90' fill='none' stroke='%23C89B54' stroke-width='6'/%3E%3Cpath d='M530 250 L670 250 M600 180 L600 320' stroke='%23C89B54' stroke-width='4'/%3E%3Ctext x='600' y='420' fill='%23F8F7F4' font-family='sans-serif' font-size='42' font-weight='bold' text-anchor='middle'%3E%D9%85%D9%83%D8%AA%D8%A8 %D8%AA%D8%A3%D8%AC%D9%8A%D8%B1 %D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA %D8%AD%D9%86%D9%8A%D9%81 %D8%A3%D9%83%D8%A7%D8%B1%3C/text%3E%3Ctext x='600' y='480' fill='%23C89B54' font-family='sans-serif' font-size='26' text-anchor='middle'%3EConcessionnaire de v%C3%A9hicules %C3%A0 moteur %E2%80%A2 Berrechid%3C/text%3E%3C/svg%3E" />
 
   <!-- Dynamic SVG Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B0E14'/%3E%3Cpolygon points='32,8 56,32 32,56 8,32' fill='none' stroke='%23C89B54' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='11' fill='none' stroke='%23F8F7F4' stroke-width='2.5'/%3E%3Cpath d='M21 32 H43 M32 32 V43' stroke='%23C89B54' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
@@ -28,8 +26,6 @@
     "@type": ["AutoRental", "AutoDealer"],
     "name": "مكتب تأجير السيارات حنيف أكار",
     "alternateName": "Hanif Car - Concessionnaire de véhicules à moteur",
-    "url": "https://your-site-url.example/",
-    "telephone": "+212635250244",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "7C7H+37F، شارع حاتم الطائي",
@@ -140,7 +136,7 @@
   <!-- ==================== TOP NAVIGATION ==================== -->
   <header class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-obsidian/85 backdrop-blur-md border-b border-bronze/15">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-
+      
       <!-- Brand Emblem & Name -->
       <a href="#top" class="flex items-center gap-3 group focus:outline-none">
         <div class="w-11 h-11 rounded-xl bg-asphalt border border-bronze/40 flex items-center justify-center shadow-lg shadow-bronze/10 group-hover:border-bronze transition-colors shrink-0">
@@ -166,12 +162,12 @@
       <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slateSteel">
         <a href="#about" class="hover:text-bronze transition-colors" data-ar="عن المكتب" data-fr="À propos">عن المكتب</a>
         <a href="#fleet-gallery" class="hover:text-bronze transition-colors" data-ar="معرض السيارات" data-fr="Galerie Véhicules">معرض السيارات</a>
-        <a href="#services" class="hover:text-bronze transition-colors" data-ar="الخدمات والحجز" data-fr="Services &amp; Réservation">الخدمات والحجز</a>
+        <a href="#services" class="hover:text-bronze transition-colors" data-ar="الخدمات" data-fr="Services">الخدمات</a>
         <a href="#location" class="hover:text-bronze transition-colors" data-ar="الموقع والاتجاهات" data-fr="Localisation">الموقع والاتجاهات</a>
       </nav>
 
-      <!-- Actions: Language Switcher + Reserve Call + Direct Directions CTA -->
-      <div class="flex items-center gap-2 sm:gap-3">
+      <!-- Actions: Language Switcher + Direct Directions CTA -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
         <button
           id="lang-toggle"
           type="button"
@@ -180,16 +176,6 @@
         >
           Français
         </button>
-
-        <a
-          href="tel:0635250244"
-          class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl glass-panel text-alabaster font-bold text-xs sm:text-sm hover:border-bronze/60 transition-all"
-        >
-          <svg class="w-4 h-4 text-bronze shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-          </svg>
-          <span class="font-latin" dir="ltr">0635250244</span>
-        </a>
 
         <a
           href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
@@ -208,10 +194,11 @@
 
   <!-- ==================== CINEMATIC PARALLAX HERO ==================== -->
   <section id="top" class="relative min-h-[92vh] pt-24 pb-16 flex items-center overflow-hidden bg-obsidian">
-
-    <!-- Layer 0: Bespoke 60FPS Automotive Light-Trail & Horizon Motion Canvas -->
+    
+    <!-- Layer 0: Bespoke 60FPS Automotive Light-Trail & Horizon Motion Canvas (Poster-backed, Muted, Seamless) -->
     <div class="absolute inset-0 z-0 parallax-layer" data-parallax-speed="0.15" aria-hidden="true">
       <canvas id="hero-cinematic-canvas"></canvas>
+      <!-- Subtle vignette & contrast gradients -->
       <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-obsidian/70 pointer-events-none"></div>
       <div class="absolute inset-0 bg-gradient-to-r from-obsidian/80 via-transparent to-obsidian/80 pointer-events-none"></div>
     </div>
@@ -228,56 +215,53 @@
     <!-- Layer 2: Foreground Content & Interactive Location Bar -->
     <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full parallax-layer" data-parallax-speed="-0.08">
       <div class="max-w-3xl">
+        <!-- Category Pill -->
         <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-panel text-bronze text-xs sm:text-sm font-semibold mb-6">
           <span class="w-2 h-2 rounded-full bg-bronze animate-pulse"></span>
-          <span data-ar="وكالة كراء السيارات وبيع المركبات ذات المحرك • برشيد" data-fr="Concessionnaire de véhicules à moteur &amp; Location • Berrechid">
+          <span data-ar="وكالة كراء السيارات وبيع المركبات ذات المحرك • برشيد" data-fr="Concessionnaire de véhicules à moteur & Location • Berrechid">
             وكالة كراء السيارات وبيع المركبات ذات المحرك • برشيد
           </span>
         </div>
 
+        <!-- Primary Exact Business Name -->
         <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-alabaster tracking-tight leading-[1.18] mb-4">
           مكتب تأجير السيارات حنيف أكار
         </h1>
 
+        <!-- Secondary Official French Category Designation -->
         <p class="text-lg sm:text-2xl text-bronze font-latin font-medium mb-6" dir="ltr">
           Concessionnaire de véhicules à moteur &amp; Agence de location
         </p>
 
+        <!-- Neutral, Accurate Supporting Copy -->
         <p
           class="text-base sm:text-lg text-slateSteel leading-relaxed max-w-2xl mb-9"
-          data-ar="حلول تنقل موثوقة وخدمات تأجير واقتناء المركبات في قلب مدينة برشيد. نرحب بزيارتكم في مقرنا بشارع حاتم الطائي أو حجز مركبتكم مباشرة عبر الرقم 0635250244."
-          data-fr="Votre adresse dédiée à la location de voitures et aux véhicules à moteur au cœur de Berrechid. Rendez-vous sur l'avenue Hatim Tai ou réservez directement au 0635250244."
+          data-ar="حلول تنقل موثوقة وخدمات تأجير واقتناء المركبات في قلب مدينة برشيد. نرحب بزيارتكم في مقرنا بشارع حاتم الطائي للاطلاع على المركبات المتوفرة وإتمام إجراءاتكم بكل سلاسة."
+          data-fr="Votre adresse dédiée à la location de voitures et aux véhicules à moteur au cœur de Berrechid. Rendez-vous dans notre agence sur l'avenue Hatim Tai pour découvrir nos solutions de mobilité."
         >
-          حلول تنقل موثوقة وخدمات تأجير واقتناء المركبات في قلب مدينة برشيد. نرحب بزيارتكم في مقرنا بشارع حاتم الطائي أو حجز مركبتكم مباشرة عبر الرقم 0635250244.
+          حلول تنقل موثوقة وخدمات تأجير واقتناء المركبات في قلب مدينة برشيد. نرحب بزيارتكم في مقرنا بشارع حاتم الطائي للاطلاع على المركبات المتوفرة وإتمام إجراءاتكم بكل سلاسة.
         </p>
 
-        <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-4">
-          <a
-            href="tel:0635250244"
-            class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-bronze text-obsidian font-bold text-base hover:bg-bronzeLight transition-all shadow-xl shadow-bronze/20"
-          >
-            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-            </svg>
-            <span data-ar="احجز الآن • 0635250244" data-fr="Réserver • 0635250244">احجز الآن • 0635250244</span>
-          </a>
-
+        <!-- Primary & Secondary Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
           <a
             href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl glass-panel text-alabaster font-semibold text-base hover:border-bronze/60 transition-all"
+            class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-bronze text-obsidian font-bold text-base hover:bg-bronzeLight transition-all shadow-xl shadow-bronze/20"
           >
-            <svg class="w-5 h-5 text-bronze shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
               <circle cx="12" cy="10" r="3" />
             </svg>
-            <span data-ar="الاتجاهات عبر خرائط جوجل" data-fr="Itinéraire Google Maps">الاتجاهات عبر خرائط جوجل</span>
+            <span data-ar="الحصول على الاتجاهات عبر خرائط جوجل" data-fr="Itinéraire sur Google Maps">
+              الحصول على الاتجاهات عبر خرائط جوجل
+            </span>
           </a>
 
           <a
             href="#fleet-gallery"
-            class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl glass-panel text-alabaster font-semibold text-base hover:border-bronze/60 transition-all"
+            class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl glass-panel text-alabaster font-semibold text-base hover:border-bronze/60 transition-all"
           >
             <span data-ar="تصفح معرض السيارات" data-fr="Explorer la galerie">تصفح معرض السيارات</span>
             <svg class="w-4 h-4 rtl:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -287,6 +271,7 @@
           </a>
         </div>
 
+        <!-- Verified Location Strip -->
         <div class="mt-10 pt-6 border-t border-white/10 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-slateSteel">
           <div class="flex items-center gap-2.5">
             <span class="w-8 h-8 rounded-lg bg-asphalt border border-bronze/30 flex items-center justify-center text-bronze shrink-0">
@@ -297,10 +282,6 @@
             </span>
             <span class="text-alabaster font-medium">7C7H+37F، شارع حاتم الطائي، Berrechid</span>
           </div>
-          <a href="tel:0635250244" class="flex items-center gap-2 text-alabaster hover:text-bronze transition-colors font-medium">
-            <span class="text-bronze" data-ar="للحجز:" data-fr="Réservation :">للحجز:</span>
-            <span class="font-latin" dir="ltr">0635250244</span>
-          </a>
           <div class="flex items-center gap-2 text-xs text-bronze/90">
             <span class="px-2.5 py-1 rounded-md bg-bronze/10 border border-bronze/25 font-latin">Plus Code: 7C7H+37F</span>
           </div>
@@ -313,7 +294,8 @@
   <section id="about" class="relative py-20 sm:py-28 bg-asphalt border-y border-bronze/15 geo-pattern overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
-
+        
+        <!-- Left/Start Column: Editorial Narrative -->
         <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-2 text-bronze text-xs font-bold uppercase tracking-widest">
             <span class="w-8 h-px bg-bronze"></span>
@@ -344,6 +326,7 @@
             نعتمد مقاربة واضحة ومباشرة في استقبال الزبناء داخل الوكالة، مع مرافقة شخصية لاختيار المركبة الأنسب لطبيعة تنقلاتكم داخل برشيد أو نحو مختلف المدن المغربية.
           </p>
 
+          <!-- Key Pillars (Factual / Category-grounded) -->
           <div class="grid sm:grid-cols-3 gap-4 pt-4">
             <div class="p-4 rounded-2xl bg-obsidian/70 border border-white/10">
               <div class="text-bronze font-bold text-sm mb-1" data-ar="موقع مركزي" data-fr="Accès Direct">موقع مركزي</div>
@@ -352,20 +335,21 @@
               </p>
             </div>
             <div class="p-4 rounded-2xl bg-obsidian/70 border border-white/10">
-              <div class="text-bronze font-bold text-sm mb-1" data-ar="تأجير ومركبات" data-fr="Location &amp; Véhicules">تأجير ومركبات</div>
+              <div class="text-bronze font-bold text-sm mb-1" data-ar="تأجير ومركبات" data-fr="Location & Véhicules">تأجير ومركبات</div>
               <p class="text-xs text-slateSteel leading-relaxed" data-ar="خدمات كراء السيارات والمركبات ذات المحرك." data-fr="Solutions de location et de véhicules à moteur.">
                 خدمات كراء السيارات والمركبات ذات المحرك.
               </p>
             </div>
             <div class="p-4 rounded-2xl bg-obsidian/70 border border-white/10">
-              <div class="text-bronze font-bold text-sm mb-1" data-ar="حجز مباشر" data-fr="Réservation Directe">حجز مباشر</div>
-              <p class="text-xs text-slateSteel leading-relaxed" data-ar="تواصل فوري عبر الرقم 0635250244 أو زيارة المقر." data-fr="Contact direct au 0635250244 ou sur place en agence.">
-                تواصل فوري عبر الرقم 0635250244 أو زيارة المقر.
+              <div class="text-bronze font-bold text-sm mb-1" data-ar="استقبال مباشر" data-fr="Accueil en Agence">استقبال مباشر</div>
+              <p class="text-xs text-slateSteel leading-relaxed" data-ar="معاينة ميدانية واستشارة مباشرة في مقر الوكالة." data-fr="Présentation sur place et conseil personnalisé en agence.">
+                معاينة ميدانية واستشارة مباشرة في مقر الوكالة.
               </p>
             </div>
           </div>
         </div>
 
+        <!-- Right/End Column: Custom Architectural Vehicle Illustration Card with Parallax Depth -->
         <div class="lg:col-span-5 parallax-layer" data-parallax-speed="0.06">
           <div class="relative rounded-3xl bg-obsidian border border-bronze/30 p-6 sm:p-8 shadow-2xl overflow-hidden">
             <div class="flex items-center justify-between mb-6">
@@ -373,6 +357,7 @@
               <span class="text-xs font-latin text-slateSteel">7C7H+37F</span>
             </div>
 
+            <!-- Featured Agency Showroom Showcase Photo -->
             <div class="relative rounded-2xl bg-charcoal overflow-hidden border border-white/10 mb-6 aspect-[16/10] group">
               <img
                 src="Capture d’écran_23-11-2026_19173_web.facebook.com.jpeg"
@@ -393,7 +378,7 @@
               <h3 class="text-lg font-bold text-alabaster">مكتب تأجير السيارات حنيف أكار</h3>
               <p class="text-sm text-slateSteel font-latin" dir="ltr">Concessionnaire de véhicules à moteur</p>
               <div class="pt-3 flex items-center justify-between text-xs text-bronze border-t border-white/10">
-                <a href="tel:0635250244" class="hover:text-bronzeLight font-latin" dir="ltr">0635250244</a>
+                <span data-ar="شارع حاتم الطائي، برشيد" data-fr="Avenue Hatim Tai, Berrechid">شارع حاتم الطائي، برشيد</span>
                 <a
                   href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
                   target="_blank"
@@ -417,6 +402,7 @@
   <section id="fleet-gallery" class="py-20 sm:py-28 bg-obsidian border-b border-bronze/15 relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
+      <!-- Gallery Header & Category Filter Controls -->
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12">
         <div class="max-w-2xl">
           <div class="inline-flex items-center gap-2 text-bronze text-xs font-bold uppercase tracking-widest mb-3">
@@ -426,7 +412,7 @@
           <h2
             class="text-2xl sm:text-4xl font-bold text-alabaster mb-3"
             data-ar="تشكيلة السيارات والمركبات المعروضة"
-            data-fr="Notre sélection de véhicules &amp; showroom"
+            data-fr="Notre sélection de véhicules & showroom"
           >
             تشكيلة السيارات والمركبات المعروضة
           </h2>
@@ -439,6 +425,7 @@
           </p>
         </div>
 
+        <!-- Category Filter Pills -->
         <div id="fleet-filters" class="flex flex-wrap items-center gap-2.5" role="tablist" aria-label="تصفية المركبات">
           <button
             type="button"
@@ -454,7 +441,7 @@
             data-filter="suv"
             class="fleet-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-asphalt text-alabaster border border-white/10 hover:border-bronze/50 transition-all cursor-pointer"
             data-ar="SUV ودفع رباعي"
-            data-fr="SUV &amp; 4x4"
+            data-fr="SUV & 4x4"
           >
             SUV ودفع رباعي
           </button>
@@ -463,7 +450,7 @@
             data-filter="sport"
             class="fleet-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-asphalt text-alabaster border border-white/10 hover:border-bronze/50 transition-all cursor-pointer"
             data-ar="رياضية وفخمة"
-            data-fr="Sport &amp; Prestige"
+            data-fr="Sport & Prestige"
           >
             رياضية وفخمة
           </button>
@@ -472,7 +459,7 @@
             data-filter="city"
             class="fleet-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-asphalt text-alabaster border border-white/10 hover:border-bronze/50 transition-all cursor-pointer"
             data-ar="سيدان وحضرية"
-            data-fr="Citadines &amp; Berlines"
+            data-fr="Citadines & Berlines"
           >
             سيدان وحضرية
           </button>
@@ -488,187 +475,44 @@
         </div>
       </div>
 
-      <div id="fleet-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <!-- Responsive Fleet Photo Grid (All 10 Uploaded Photos) -->
+      <div id="fleet-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated cleanly via JS array containing all 10 exact filenames for synchronized lightbox navigation -->
+      </div>
 
+      <!-- Bottom Agency Visit Banner -->
       <div class="mt-12 rounded-3xl bg-asphalt border border-bronze/25 p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
         <div class="space-y-1">
           <h3
             class="text-lg sm:text-xl font-bold text-alabaster"
-            data-ar="هل ترغبون في حجز سيارة أو معاينة المركبات مباشرة في مقرنا؟"
-            data-fr="Vous souhaitez réserver un véhicule ou visiter notre agence ?"
+            data-ar="هل ترغبون في معاينة المركبات مباشرة في مقرنا؟"
+            data-fr="Vous souhaitez découvrir nos véhicules directement sur place ?"
           >
-            هل ترغبون في حجز سيارة أو معاينة المركبات مباشرة في مقرنا؟
+            هل ترغبون في معاينة المركبات مباشرة في مقرنا؟
           </h3>
           <p
             class="text-sm text-slateSteel"
-            data-ar="للحجز والاستفسار: 0635250244 • العنوان: 7C7H+37F، شارع حاتم الطائي، برشيد."
-            data-fr="Réservation : 0635250244 • Adresse : 7C7H+37F، شارع حاتم الطائي, Berrechid."
+            data-ar="تفضلوا بزيارة مكتب تأجير السيارات حنيف أكار في 7C7H+37F، شارع حاتم الطائي، برشيد."
+            data-fr="Rendez-vous chez مكتب تأجير السيارات حنيف أكار au 7C7H+37F، شارع حاتم الطائي, Berrechid."
           >
-            للحجز والاستفسار: 0635250244 • العنوان: 7C7H+37F، شارع حاتم الطائي، برشيد.
+            تفضلوا بزيارة مكتب تأجير السيارات حنيف أكار في 7C7H+37F، شارع حاتم الطائي، برشيد.
           </p>
         </div>
-        <div class="flex flex-wrap items-center gap-3 shrink-0">
-          <a
-            href="tel:0635250244"
-            class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-bronze text-obsidian font-bold text-sm hover:bg-bronzeLight transition-all shadow-lg shadow-bronze/20"
-          >
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-            </svg>
-            <span class="font-latin" dir="ltr">0635250244</span>
-          </a>
-          <a
-            href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl bg-obsidian border border-bronze/35 text-alabaster font-bold text-sm hover:border-bronze transition-all"
-          >
-            <span data-ar="الاتجاهات" data-fr="Itinéraire">الاتجاهات</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==================== SERVICES SECTION ==================== -->
-  <section id="services" class="py-20 sm:py-28 bg-asphalt border-b border-bronze/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl mb-12">
-        <div class="inline-flex items-center gap-2 text-bronze text-xs font-bold uppercase tracking-widest mb-3">
-          <span class="w-8 h-px bg-bronze"></span>
-          <span data-ar="خدماتنا والحجز" data-fr="Services &amp; Réservation">خدماتنا والحجز</span>
-        </div>
-        <h2
-          class="text-2xl sm:text-4xl font-bold text-alabaster mb-3"
-          data-ar="خدمات كراء السيارات والمركبات ذات المحرك"
-          data-fr="Location de voitures et véhicules à moteur"
+        <a
+          href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-bronze text-obsidian font-bold text-sm hover:bg-bronzeLight transition-all shrink-0 shadow-lg shadow-bronze/20"
         >
-          خدمات كراء السيارات والمركبات ذات المحرك
-        </h2>
-        <p
-          class="text-slateSteel text-sm sm:text-base leading-relaxed"
-          data-ar="تواصلوا معنا على الرقم 0635250244 أو زوروا مكتبنا في برشيد للاستفسار عن توفر المركبات والحجز."
-          data-fr="Appelez le 0635250244 ou rendez-vous à notre agence à Berrechid pour vérifier les disponibilités et réserver."
-        >
-          تواصلوا معنا على الرقم 0635250244 أو زوروا مكتبنا في برشيد للاستفسار عن توفر المركبات والحجز.
-        </p>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <polygon points="3 11 22 2 13 21 11 13 3 11" />
+          </svg>
+          <span data-ar="الاتجاهات إلى الوكالة" data-fr="Itinéraire vers l'agence">الاتجاهات إلى الوكالة</span>
+        </a>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="p-6 sm:p-8 rounded-3xl bg-obsidian border border-white/10 space-y-3">
-          <div class="w-11 h-11 rounded-2xl bg-bronze/15 border border-bronze/35 text-bronze flex items-center justify-center font-bold">01</div>
-          <h3 class="text-lg font-bold text-alabaster" data-ar="كراء السيارات" data-fr="Location de voitures">كراء السيارات</h3>
-          <p class="text-sm text-slateSteel leading-relaxed" data-ar="حلول تنقل مرنة للرحلات اليومية والعملية انطلاقاً من برشيد." data-fr="Solutions de mobilité adaptées aux déplacements quotidiens et professionnels depuis Berrechid.">
-            حلول تنقل مرنة للرحلات اليومية والعملية انطلاقاً من برشيد.
-          </p>
-        </div>
-
-        <div class="p-6 sm:p-8 rounded-3xl bg-obsidian border border-white/10 space-y-3">
-          <div class="w-11 h-11 rounded-2xl bg-bronze/15 border border-bronze/35 text-bronze flex items-center justify-center font-bold">02</div>
-          <h3 class="text-lg font-bold text-alabaster" data-ar="مركبات ذات محرك" data-fr="Véhicules à moteur">مركبات ذات محرك</h3>
-          <p class="text-sm text-slateSteel leading-relaxed" data-ar="استعراض ومعاينة مختلف فئات المركبات المعروضة داخل الوكالة." data-fr="Découverte et présentation des véhicules disponibles en agence à Berrechid.">
-            استعراض ومعاينة مختلف فئات المركبات المعروضة داخل الوكالة.
-          </p>
-        </div>
-
-        <div class="p-6 sm:p-8 rounded-3xl bg-obsidian border border-bronze/30 space-y-4">
-          <div class="w-11 h-11 rounded-2xl bg-bronze/15 border border-bronze/35 text-bronze flex items-center justify-center font-bold">03</div>
-          <h3 class="text-lg font-bold text-alabaster" data-ar="حجز مباشر عبر الهاتف" data-fr="Réservation téléphonique">حجز مباشر عبر الهاتف</h3>
-          <p class="text-sm text-slateSteel leading-relaxed" data-ar="اتصلوا مباشرة لتأكيد الحجز والاستفسار عن العروض المتوفرة." data-fr="Appelez directement pour confirmer votre réservation et connaître les disponibilités.">
-            اتصلوا مباشرة لتأكيد الحجز والاستفسار عن العروض المتوفرة.
-          </p>
-          <a
-            href="tel:0635250244"
-            class="inline-flex items-center gap-2 text-bronze hover:text-bronzeLight font-bold text-sm font-latin"
-            dir="ltr"
-          >
-            <span>0635250244</span>
-            <span>→</span>
-          </a>
-        </div>
-      </div>
     </div>
   </section>
-
-  <!-- ==================== LOCATION & DIRECTIONS SECTION ==================== -->
-  <section id="location" class="py-20 sm:py-28 bg-obsidian">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
-        <div class="lg:col-span-5 rounded-3xl bg-asphalt border border-bronze/25 p-6 sm:p-8 flex flex-col justify-between space-y-6">
-          <div class="space-y-4">
-            <div class="inline-flex items-center gap-2 text-bronze text-xs font-bold uppercase tracking-widest">
-              <span class="w-8 h-px bg-bronze"></span>
-              <span data-ar="العنوان والحجز" data-fr="Adresse &amp; Réservation">العنوان والحجز</span>
-            </div>
-            <h2 class="text-2xl sm:text-3xl font-bold text-alabaster" data-ar="زوروا مكتبنا في برشيد" data-fr="Visitez notre agence à Berrechid">
-              زوروا مكتبنا في برشيد
-            </h2>
-            <p class="text-sm sm:text-base text-slateSteel leading-relaxed">
-              مكتب تأجير السيارات حنيف أكار<br />
-              7C7H+37F، شارع حاتم الطائي، Berrechid
-            </p>
-            <div class="pt-2">
-              <span class="block text-xs text-slateSteel mb-1" data-ar="رقم الحجز والاستفسار:" data-fr="Numéro de réservation :">رقم الحجز والاستفسار:</span>
-              <a href="tel:0635250244" class="text-lg font-bold text-bronze hover:text-bronzeLight font-latin" dir="ltr">
-                0635250244
-              </a>
-            </div>
-          </div>
-
-          <div class="pt-4 border-t border-white/10 flex flex-col sm:flex-row gap-3">
-            <a
-              href="tel:0635250244"
-              class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-4 rounded-2xl bg-bronze text-obsidian font-bold text-sm hover:bg-bronzeLight transition-all shadow-lg shadow-bronze/20"
-            >
-              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-              </svg>
-              <span data-ar="اتصل للحجز" data-fr="Appeler pour réserver">اتصل للحجز</span>
-            </a>
-
-            <a
-              href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-4 rounded-2xl bg-obsidian border border-bronze/35 text-alabaster font-bold text-sm hover:border-bronze transition-all"
-            >
-              <svg class="w-4 h-4 text-bronze shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                <circle cx="12" cy="10" r="3" />
-              </svg>
-              <span data-ar="خرائط جوجل" data-fr="Google Maps">خرائط جوجل</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-bronze/25 bg-asphalt min-h-[340px]">
-          <iframe
-            title="خريطة مكتب تأجير السيارات حنيف أكار — برشيد"
-            src="https://maps.google.com/maps?q=7C7H%2B37F%2C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%AD%D8%A7%D8%AA%D9%85%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C%20Berrechid&z=16&output=embed"
-            class="w-full h-full min-h-[340px] border-0"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-          ></iframe>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="bg-asphalt border-t border-bronze/15 py-10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slateSteel">
-      <div>
-        <span class="font-bold text-alabaster">مكتب تأجير السيارات حنيف أكار</span>
-        <span class="mx-2 text-bronze">•</span>
-        <span>7C7H+37F، شارع حاتم الطائي، Berrechid</span>
-      </div>
-      <div class="flex items-center gap-4">
-        <a href="tel:0635250244" class="text-bronze hover:text-bronzeLight font-semibold font-latin" dir="ltr">0635250244</a>
-        <span class="font-latin" dir="ltr">Concessionnaire de véhicules à moteur</span>
-      </div>
-    </div>
-  </footer>
 
   <!-- ==================== LIGHTBOX MODAL FOR PHOTO INSPECTION ==================== -->
   <div
@@ -679,6 +523,7 @@
     aria-labelledby="lightbox-title"
   >
     <div class="relative w-full max-w-5xl rounded-3xl bg-asphalt border border-bronze/35 overflow-hidden shadow-2xl">
+      <!-- Top Bar -->
       <div class="flex items-center justify-between px-5 py-4 border-b border-white/10">
         <div>
           <span id="lightbox-category" class="text-xs font-semibold text-bronze block"></span>
@@ -700,6 +545,7 @@
         </div>
       </div>
 
+      <!-- Image Viewport -->
       <div class="relative bg-obsidian flex items-center justify-center max-h-[70vh] overflow-hidden">
         <img
           id="lightbox-img"
@@ -708,6 +554,7 @@
           class="max-h-[70vh] w-auto max-w-full object-contain select-none"
         />
 
+        <!-- Prev / Next Buttons -->
         <button
           id="lightbox-prev"
           type="button"
@@ -731,219 +578,570 @@
         </button>
       </div>
 
+      <!-- Bottom Caption & Direct Agency Directions CTA -->
       <div class="px-5 py-4 bg-asphalt border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <p id="lightbox-desc" class="text-xs sm:text-sm text-slateSteel"></p>
-        <div class="flex flex-wrap items-center gap-2.5 shrink-0">
-          <a
-            href="tel:0635250244"
-            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-bronze text-obsidian font-bold text-xs sm:text-sm hover:bg-bronzeLight transition-all"
-          >
-            <span data-ar="احجز الآن • 0635250244" data-fr="Réserver • 0635250244">احجز الآن • 0635250244</span>
-          </a>
-          <a
-            href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian border border-bronze/35 text-alabaster font-bold text-xs sm:text-sm hover:border-bronze transition-all"
-          >
-            <span data-ar="الاتجاهات" data-fr="Itinéraire">الاتجاهات</span>
-          </a>
-        </div>
+        <a
+          href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-bronze text-obsidian font-bold text-xs hover:bg-bronzeLight transition-colors shrink-0"
+        >
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polygon points="3 11 22 2 13 21 11 13 3 11" />
+          </svg>
+          <span data-ar="الاتجاهات إلى الوكالة" data-fr="Itinéraire vers l'agence">الاتجاهات إلى الوكالة</span>
+        </a>
       </div>
     </div>
   </div>
 
-  <!-- ==================== INTERACTIVE SCRIPTS ==================== -->
+  <!-- ==================== SERVICES & FLEET CATEGORIES ==================== -->
+  <section id="services" class="py-20 sm:py-28 bg-obsidian relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="max-w-2xl mb-14">
+        <div class="inline-flex items-center gap-2 text-bronze text-xs font-bold uppercase tracking-widest mb-3">
+          <span class="w-8 h-px bg-bronze"></span>
+          <span data-ar="مجالات الخدمة" data-fr="Nos Prestations">مجالات الخدمة</span>
+        </div>
+        <h2
+          class="text-2xl sm:text-4xl font-bold text-alabaster mb-4"
+          data-ar="خدمات تأجير السيارات والمركبات ذات المحرك"
+          data-fr="Location de voitures & véhicules à moteur"
+        >
+          خدمات تأجير السيارات والمركبات ذات المحرك
+        </h2>
+        <p
+          class="text-slateSteel text-base leading-relaxed"
+          data-ar="نضع رهن إشارتكم خيارات متنوعة تلائم التنقل الحضري، الرحلات العائلية، والاحتياجات المهنية انطلاقاً من مقرنا في برشيد."
+          data-fr="Des solutions adaptées aux déplacements urbains, trajets familiaux et besoins professionnels au départ de notre agence de Berrechid."
+        >
+          نضع رهن إشارتكم خيارات متنوعة تلائم التنقل الحضري، الرحلات العائلية، والاحتياجات المهنية انطلاقاً من مقرنا في برشيد.
+        </p>
+      </div>
+
+      <!-- 4 Category Cards (Strictly neutral, zero fabricated prices or claims) -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Card 1 -->
+        <article class="group rounded-3xl bg-asphalt border border-white/10 hover:border-bronze/50 p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-obsidian border border-bronze/30 flex items-center justify-center text-bronze mb-6 group-hover:scale-105 transition-transform">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-alabaster mb-2.5" data-ar="كراء السيارات قصير المدى" data-fr="Location courte durée">
+              كراء السيارات قصير المدى
+            </h3>
+            <p class="text-sm text-slateSteel leading-relaxed" data-ar="تأجير يومي أو أسبوعي للمركبات لتلبية تنقلاتكم السريعة داخل مدينة برشيد وضواحيها." data-fr="Formules de location à la journée ou à la semaine pour vos déplacements ponctuels à Berrechid et ses environs.">
+              تأجير يومي أو أسبوعي للمركبات لتلبية تنقلاتكم السريعة داخل مدينة برشيد وضواحيها.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 text-xs font-semibold text-bronze" data-ar="متوفر بالوكالة" data-fr="Disponible en agence">
+            متوفر بالوكالة
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="group rounded-3xl bg-asphalt border border-white/10 hover:border-bronze/50 p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-obsidian border border-bronze/30 flex items-center justify-center text-bronze mb-6 group-hover:scale-105 transition-transform">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2" />
+                <circle cx="6.5" cy="16.5" r="2.5" />
+                <circle cx="16.5" cy="16.5" r="2.5" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-alabaster mb-2.5" data-ar="المركبات ذات المحرك" data-fr="Véhicules à moteur">
+              المركبات ذات المحرك
+            </h3>
+            <p class="text-sm text-slateSteel leading-relaxed" data-ar="مواكبة المهتمين باقتناء أو استبدال المركبات ذات المحرك عبر المعاينة المباشرة في المقر." data-fr="Accompagnement pour l'acquisition et la présentation de véhicules à moteur directement sur place.">
+              مواكبة المهتمين باقتناء أو استبدال المركبات ذات المحرك عبر المعاينة المباشرة في المقر.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 text-xs font-semibold text-bronze" data-ar="معاينة ميدانية" data-fr="Présentation sur place">
+            معاينة ميدانية
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="group rounded-3xl bg-asphalt border border-white/10 hover:border-bronze/50 p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-obsidian border border-bronze/30 flex items-center justify-center text-bronze mb-6 group-hover:scale-105 transition-transform">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-alabaster mb-2.5" data-ar="التنقلات المهنية" data-fr="Mobilité professionnelle">
+              التنقلات المهنية
+            </h3>
+            <p class="text-sm text-slateSteel leading-relaxed" data-ar="صيغ تأجير مرنة مخصصة للمقاولات والمهنيين العاملين في جهة برشيد والدار البيضاء-سطات." data-fr="Solutions flexibles adaptées aux déplacements professionnels dans la région de Berrechid et Casablanca-Settat.">
+              صيغ تأجير مرنة مخصصة للمقاولات والمهنيين العاملين في جهة برشيد والدار البيضاء-سطات.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 text-xs font-semibold text-bronze" data-ar="عقود مرنة" data-fr="Formules flexibles">
+            عقود مرنة
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="group rounded-3xl bg-asphalt border border-white/10 hover:border-bronze/50 p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-obsidian border border-bronze/30 flex items-center justify-center text-bronze mb-6 group-hover:scale-105 transition-transform">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-alabaster mb-2.5" data-ar="السفر بين المدن" data-fr="Trajets longue distance">
+              السفر بين المدن
+            </h3>
+            <p class="text-sm text-slateSteel leading-relaxed" data-ar="مركبات مهيأة للرحلات الطويلة والتنقلات العائلية عبر الشبكة الطرقية انطلاقاً من برشيد." data-fr="Véhicules adaptés aux trajets interurbains et déplacements familiaux au départ de Berrechid.">
+              مركبات مهيأة للرحلات الطويلة والتنقلات العائلية عبر الشبكة الطرقية انطلاقاً من برشيد.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/5 text-xs font-semibold text-bronze" data-ar="انطلاق من برشيد" data-fr="Départ Berrechid">
+            انطلاق من برشيد
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOCATION & INTERACTIVE DIRECTIONS CARD ==================== -->
+  <section id="location" class="py-20 sm:py-28 bg-asphalt border-t border-bronze/15 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-obsidian border border-bronze/30 overflow-hidden shadow-2xl grid lg:grid-cols-12">
+        
+        <!-- Location Details Column -->
+        <div class="lg:col-span-6 p-8 sm:p-12 flex flex-col justify-between space-y-8">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 text-bronze text-xs font-bold uppercase tracking-widest">
+              <span class="w-8 h-px bg-bronze"></span>
+              <span data-ar="الموقع الجغرافي" data-fr="Localisation & Accès">الموقع الجغرافي</span>
+            </div>
+
+            <h2
+              class="text-2xl sm:text-3xl font-bold text-alabaster"
+              data-ar="زيارتنا في برشيد"
+              data-fr="Nous trouver à Berrechid"
+            >
+              زيارتنا في برشيد
+            </h2>
+
+            <p
+              class="text-slateSteel text-sm sm:text-base leading-relaxed"
+              data-ar="يمكنكم التوجه مباشرة إلى مقر مكتب تأجير السيارات حنيف أكار باستخدام العنوان الرسمي أو رمز الموقع عبر خرائط جوجل."
+              data-fr="Rejoignez directement l'agence مكتب تأجير السيارات حنيف أكار via l'adresse officielle ou le Plus Code sur Google Maps."
+            >
+              يمكنكم التوجه مباشرة إلى مقر مكتب تأجير السيارات حنيف أكار باستخدام العنوان الرسمي أو رمز الموقع عبر خرائط جوجل.
+            </p>
+          </div>
+
+          <!-- Address Box -->
+          <div class="space-y-4">
+            <div class="p-5 rounded-2xl bg-asphalt border border-white/10 space-y-3">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-bronze/15 border border-bronze/30 flex items-center justify-center text-bronze shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div class="space-y-1 flex-1">
+                  <div class="text-xs text-slateSteel" data-ar="العنوان المسجل" data-fr="Adresse enregistrée">العنوان المسجل</div>
+                  <div class="text-base sm:text-lg font-bold text-alabaster select-all" id="address-text">
+                    7C7H+37F، شارع حاتم الطائي, Berrechid
+                  </div>
+                  <div class="text-xs text-slateSteel font-latin" dir="ltr">
+                    Rue Hatim Tai, Berrechid, Maroc
+                  </div>
+                </div>
+              </div>
+
+              <!-- Copy Address Utility (Using document.execCommand fallback for iframe safety) -->
+              <div class="pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <button
+                  id="copy-address-btn"
+                  type="button"
+                  class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-obsidian hover:bg-charcoal text-xs font-semibold text-alabaster border border-white/15 transition-colors cursor-pointer"
+                >
+                  <svg class="w-3.5 h-3.5 text-bronze" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  <span id="copy-address-label" data-ar="نسخ العنوان" data-fr="Copier l'adresse">نسخ العنوان</span>
+                </button>
+
+                <span id="copy-feedback" class="text-xs text-bronze font-medium hidden" role="status"></span>
+              </div>
+            </div>
+
+            <!-- Primary Google Maps Directions Button -->
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-3 px-6 py-4 rounded-2xl bg-bronze text-obsidian font-bold text-base hover:bg-bronzeLight transition-all shadow-lg shadow-bronze/20"
+            >
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11" />
+              </svg>
+              <span data-ar="بدء الملاحة عبر خرائط جوجل (Itinéraire)" data-fr="Démarrer l'itinéraire Google Maps">
+                بدء الملاحة عبر خرائط جوجل (Itinéraire)
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Stylised Interactive Urban Map Schematic Column -->
+        <div class="lg:col-span-6 relative min-h-[340px] bg-charcoal border-t lg:border-t-0 lg:border-s border-bronze/20 flex items-center justify-center p-6 overflow-hidden">
+          <!-- Architectural Urban Street Grid SVG -->
+          <svg class="absolute inset-0 w-full h-full object-cover" viewBox="0 0 600 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="600" height="460" fill="#131822" />
+            <!-- Urban Blocks -->
+            <rect x="40" y="40" width="160" height="110" rx="12" fill="#1B2230" />
+            <rect x="240" y="40" width="150" height="110" rx="12" fill="#1B2230" />
+            <rect x="430" y="40" width="130" height="110" rx="12" fill="#1B2230" />
+            <rect x="40" y="210" width="160" height="100" rx="12" fill="#1B2230" />
+            <rect x="240" y="210" width="150" height="100" rx="12" fill="#1B2230" />
+            <rect x="430" y="210" width="130" height="100" rx="12" fill="#1B2230" />
+            <rect x="40" y="340" width="240" height="90" rx="12" fill="#1B2230" />
+            <rect x="320" y="340" width="240" height="90" rx="12" fill="#1B2230" />
+
+            <!-- Primary Avenue: شارع حاتم الطائي -->
+            <line x1="0" y1="180" x2="600" y2="180" stroke="#C89B54" stroke-opacity="0.55" stroke-width="10" />
+            <line x1="0" y1="180" x2="600" y2="180" stroke="#F8F7F4" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="10 10" />
+
+            <!-- Cross Streets -->
+            <line x1="220" y1="0" x2="220" y2="460" stroke="#293347" stroke-width="8" />
+            <line x1="410" y1="0" x2="410" y2="460" stroke="#293347" stroke-width="8" />
+
+            <!-- Street Label -->
+            <text x="115" y="172" fill="#DFBA78" font-family="Cairo, sans-serif" font-size="13" font-weight="700">شارع حاتم الطائي</text>
+            <text x="455" y="198" fill="#8F9BB0" font-family="Plus Jakarta Sans, sans-serif" font-size="11">BERRECHID</text>
+          </svg>
+
+          <!-- Interactive Destination Pin Card -->
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="relative z-10 group flex flex-col items-center text-center max-w-xs"
+          >
+            <div class="relative mb-3">
+              <span class="absolute -inset-3 rounded-full bg-bronze/25 animate-ping"></span>
+              <div class="relative w-14 h-14 rounded-2xl bg-bronze text-obsidian flex items-center justify-center shadow-xl shadow-bronze/40 group-hover:scale-110 transition-transform">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+            </div>
+            <div class="glass-panel px-5 py-3.5 rounded-2xl shadow-xl border border-bronze/40">
+              <div class="text-sm font-bold text-alabaster">مكتب تأجير السيارات حنيف أكار</div>
+              <div class="text-xs text-bronze mt-0.5 font-latin">7C7H+37F • Berrechid</div>
+              <div class="mt-2 inline-flex items-center gap-1.5 text-[11px] font-semibold text-alabaster/90 group-hover:text-bronze transition-colors">
+                <span data-ar="انقر لفتح المسار في خرائط جوجل" data-fr="Cliquer pour ouvrir Google Maps">انقر لفتح المسار في خرائط جوجل</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian border-t border-white/10 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
+        
+        <!-- Brand Identity -->
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-asphalt border border-bronze/40 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <polygon points="32,6 58,32 32,58 6,32" stroke="#C89B54" stroke-width="2.5" />
+              <circle cx="32" cy="32" r="12" stroke="#F8F7F4" stroke-width="2.2" />
+              <path d="M20 32H44M32 32V44" stroke="#C89B54" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <div class="text-base font-bold text-alabaster">مكتب تأجير السيارات حنيف أكار</div>
+            <div class="text-xs text-bronze font-latin" dir="ltr">Concessionnaire de véhicules à moteur • Berrechid</div>
+          </div>
+        </div>
+
+        <!-- Direct Map Link -->
+        <div class="flex flex-wrap items-center gap-4">
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-asphalt hover:bg-charcoal border border-bronze/35 text-sm font-semibold text-alabaster transition-colors"
+          >
+            <svg class="w-4 h-4 text-bronze" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>7C7H+37F، شارع حاتم الطائي، Berrechid</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slateSteel">
+        <div>
+          © <span id="current-year"></span> مكتب تأجير السيارات حنيف أكار — Berrechid.
+        </div>
+        <div class="font-latin" dir="ltr">
+          Concessionnaire de véhicules à moteur • 7C7H+37F, Berrechid
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE SCRIPT: HERO CANVAS, PARALLAX & BILINGUAL TOGGLE ==================== -->
   <script>
     (function () {
-      const htmlEl = document.documentElement;
-      const langBtn = document.getElementById('lang-toggle');
-      let currentLang = 'ar';
+      'use strict';
 
-      const fleetItems = [
-        {
-          id: 1,
-          src: 'Capture d’écran_23-11-2026_19173_web.facebook.com.jpeg',
-          category: 'showroom',
-          catAr: 'صالة العرض',
-          catFr: 'Showroom',
-          titleAr: 'عرض المركبات داخل الوكالة',
-          titleFr: 'Présentation en agence',
-          descAr: 'نماذج مختارة من المركبات المعروضة لدى مكتب تأجير السيارات حنيف أكار ببرشيد.',
-          descFr: 'Aperçu des véhicules présentés par مكتب تأجير السيارات حنيف أكار à Berrechid.'
-        },
-        {
-          id: 2,
-          src: 'Capture d’écran_23-11-2026_191722_web.facebook.com.jpeg',
-          category: 'suv',
-          catAr: 'SUV ودفع رباعي',
-          catFr: 'SUV & 4x4',
-          titleAr: 'مركبة دفع رباعي SUV',
-          titleFr: 'SUV 4x4',
-          descAr: 'تصميم رحب مناسب للتنقلات الطويلة والرحلات العائلية.',
-          descFr: 'Espace généreux adapté aux trajets longue distance et familiaux.'
-        },
-        {
-          id: 3,
-          src: 'Capture d’écran_23-11-2026_191735_web.facebook.com.jpeg',
-          category: 'sport',
-          catAr: 'رياضية وفخمة',
-          catFr: 'Sport & Prestige',
-          titleAr: 'خطوط رياضية ديناميكية',
-          titleFr: 'Ligne sportive',
-          descAr: 'حضور عصري وأداء متوازن للطرق السريعة والمدن.',
-          descFr: 'Style dynamique et conduite réactive sur route et en ville.'
-        },
-        {
-          id: 4,
-          src: 'Capture d’écran_23-11-2026_191746_web.facebook.com.jpeg',
-          category: 'city',
-          catAr: 'سيدان وحضرية',
-          catFr: 'Citadines & Berlines',
-          titleAr: 'سيارة سيدان عملية',
-          titleFr: 'Berline polyvalente',
-          descAr: 'راحة قيادة يومية مناسبة للتنقل داخل برشيد والمناطق المجاورة.',
-          descFr: 'Confort quotidien idéal pour circuler à Berrechid et alentours.'
-        },
-        {
-          id: 5,
-          src: 'Capture d’écran_23-11-2026_191756_web.facebook.com.jpeg',
-          category: 'suv',
-          catAr: 'SUV ودفع رباعي',
-          catFr: 'SUV & 4x4',
-          titleAr: 'SUV عصري متعدد الاستخدامات',
-          titleFr: 'SUV polyvalent',
-          descAr: 'مقصورة مريحة وثبات جيد على مختلف المسارات.',
-          descFr: 'Habitacle confortable et bonne tenue sur différents parcours.'
-        },
-        {
-          id: 6,
-          src: 'Capture d’écran_23-11-2026_19186_web.facebook.com.jpeg',
-          category: 'sport',
-          catAr: 'رياضية وفخمة',
-          catFr: 'Sport & Prestige',
-          titleAr: 'طراز فاخر بلمسات دقيقة',
-          titleFr: 'Modèle prestige',
-          descAr: 'اهتمام بالتفاصيل الخارجية والراحة الداخلية.',
-          descFr: 'Finitions soignées et confort intérieur.'
-        },
-        {
-          id: 7,
-          src: 'Capture d’écran_23-11-2026_191815_web.facebook.com.jpeg',
-          category: 'city',
-          catAr: 'سيدان وحضرية',
-          catFr: 'Citadines & Berlines',
-          titleAr: 'سيارة حضرية اقتصادية',
-          titleFr: 'Citadine agile',
-          descAr: 'سهولة في المناورة والركن خلال التنقلات اليومية.',
-          descFr: 'Maniabilité pratique pour les déplacements urbains.'
-        },
-        {
-          id: 8,
-          src: 'Capture d’écran_23-11-2026_191826_web.facebook.com.jpeg',
-          category: 'suv',
-          catAr: 'SUV ودفع رباعي',
-          catFr: 'SUV & 4x4',
-          titleAr: 'مركبة SUV للطرق المتنوعة',
-          titleFr: 'SUV route & voyage',
-          descAr: 'رحابة داخلية مناسبة للأمتعة والسفر.',
-          descFr: 'Volume utile adapté aux bagages et aux voyages.'
-        },
-        {
-          id: 9,
-          src: 'Capture d’écran_23-11-2026_191836_web.facebook.com.jpeg',
-          category: 'sport',
-          catAr: 'رياضية وفخمة',
-          catFr: 'Sport & Prestige',
-          titleAr: 'إطلالة رياضية أنيقة',
-          titleFr: 'Style sport élégant',
-          descAr: 'توازن بين الطابع الرياضي والعملية في الاستخدام.',
-          descFr: 'Équilibre entre allure sportive et usage régulier.'
-        },
-        {
-          id: 10,
-          src: 'Capture d’écran_23-11-2026_191847_web.facebook.com.jpeg',
-          category: 'city',
-          catAr: 'سيدان وحضرية',
-          catFr: 'Citadines & Berlines',
-          titleAr: 'مركبة مريحة للتنقل اليومي',
-          titleFr: 'Véhicule confortable',
-          descAr: 'خيار عملي متوفر للاستفسار والمعاينة في الوكالة.',
-          descFr: 'Modèle à découvrir directement auprès de notre agence.'
-        }
-      ];
+      // 1. Set current year in footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // 2. Bilingual Arabic (RTL) / French (LTR) Toggle
+      const langToggleBtn = document.getElementById('lang-toggle');
+      let currentLang = 'ar';
 
       function applyLanguage(lang) {
         currentLang = lang;
-        htmlEl.lang = lang;
-        htmlEl.dir = lang === 'ar' ? 'rtl' : 'ltr';
-        if (langBtn) {
-          langBtn.textContent = lang === 'ar' ? 'Français' : 'العربية';
+        const html = document.documentElement;
+        html.setAttribute('lang', lang);
+        html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+        if (langToggleBtn) {
+          langToggleBtn.textContent = lang === 'ar' ? 'Français' : 'العربية';
         }
+
         document.querySelectorAll('[data-ar][data-fr]').forEach((el) => {
-          el.textContent = lang === 'ar' ? el.getAttribute('data-ar') : el.getAttribute('data-fr');
+          el.textContent = el.getAttribute(lang === 'ar' ? 'data-ar' : 'data-fr');
         });
+
         renderFleetGrid(activeFilter);
+        if (lightboxEl && !lightboxEl.classList.contains('hidden')) {
+          updateLightboxContent();
+        }
       }
 
-      if (langBtn) {
-        langBtn.addEventListener('click', () => {
+      if (langToggleBtn) {
+        langToggleBtn.addEventListener('click', () => {
           applyLanguage(currentLang === 'ar' ? 'fr' : 'ar');
         });
       }
 
-      const gridEl = document.getElementById('fleet-grid');
-      const filterBtns = document.querySelectorAll('.fleet-filter-btn');
+      // 2B. Fleet Gallery Data (All 10 Uploaded Photos) & Interactive Lightbox
+      const fleetItems = [
+        {
+          src: 'Capture d’écran_23-11-2026_191822_web.facebook.com.jpg',
+          category: 'suv',
+          catAr: 'SUV ودفع رباعي',
+          catFr: 'SUV & 4x4',
+          titleAr: 'مرسيدس-AMG الفئة G — أسود',
+          titleFr: 'Mercedes-AMG Classe G — Noir',
+          descAr: 'سيارة دفع رباعي فاخرة بتصميم أيقوني وحضور قوي متوفرة ضمن تشكيلة الوكالة.',
+          descFr: 'SUV de prestige au design emblématique présenté au sein de notre sélection.'
+        },
+        {
+          src: 'Capture d’écran_23-11-2026_192213_web.facebook.com.jpeg',
+          category: 'suv',
+          catAr: 'SUV ودفع رباعي',
+          catFr: 'SUV & 4x4',
+          titleAr: 'مازيراتي ليفانتي — أسود',
+          titleFr: 'Maserati Levante — Noir',
+          descAr: 'سيارة رياضية متعددة الاستخدامات تجمع بين الفخامة الإيطالية والراحة في التنقل.',
+          descFr: 'SUV italien alliant raffinement, espace et dynamisme sur route.'
+        },
+        {
+          src: 'Capture d’écran_23-11-2026_192051_web.facebook.com.jpeg',
+          category: 'sport',
+          catAr: 'رياضية وفخمة',
+          catFr: 'Sport & Prestige',
+          titleAr: 'فيراري 488 GTB — أحمر',
+          titleFr: 'Ferrari 488 GTB — Rouge',
+          descAr: 'سيارة رياضية استثنائية بمقصورة جلدية فاخرة للمناسبات الخاصة.',
+          descFr: 'Coupé sportif d’exception avec intérieur cuir pour vos événements spéciaux.'
+        },
+        {
+          src: 'Capture d’écran_23-11-2026_191933_web.facebook.com.jpg',
+          category: 'suv',
+          catAr: 'SUV ودفع رباعي',
+          catFr: 'SUV & 4x4',
+          titleAr: 'رينج روفر أوتوبيوغرافي — أبيض',
+          titleFr: 'Range Rover Autobiography — Blanc',
+          descAr: 'سيارة دفع رباعي رحبة بتشطيبات راقية ومقصورة VIP مريحة.',
+          descFr: 'SUV grand confort aux finitions soignées et habitacle spacieux.'
+        },
+        {
+          src: 'Capture d’écran_23-11-2026_192026_web.facebook.com.jpg',
+          category: 'city',
+          catAr: 'سيدان وحضرية',
+          catFr: 'Citadines & Berlines',
+          titleAr: 'مازيراتي جيبلي — أسود',
+          titleFr: 'Maserati Ghibli — Noir',
+          descAr: 'سيدان رياضية أنيقة مناسبة للتنقلات المهنية والرحلات بين المدن.',
+          descFr: 'Berline statutaire élégante adaptée aux déplacements professionnels et interurbains.'
+        },
+        {
+          src: 'Capture d’écran_23-11-2026_19173_web.facebook.com.jpeg',
+          category: 'suv',
+          catAr: 'SUV ودفع رباعي',
+          catFr: 'SUV & 4x4',
+          titleAr: 'بيجو 3008 فاست باك — أبيض',
+          titleFr: 'Peugeot 3008 Fastback — Blanc',
+          descAr: 'سيارة كروس أوفر عصرية في صالة العرض بتصميم انسيابي وتجهيزات حديثة.',
+          descFr: 'SUV moderne à silhouette fastback présenté en showroom.'
+        },
+        {
+          src: 'Capture d’écran_23-11-2026_19218_web.facebook.com.jpeg',
+          category: 'suv',
+          catAr: 'SUV ودفع رباعي',
+          catFr: 'SUV & 4x4',
+          titleAr: 'جيب غراند شيروكي — أسود',
+          titleFr: 'Jeep Grand Cherokee — Noir',
+          descAr: 'سيارة دفع رباعي متينة ومريحة للرحلات الطويلة والتنقلات العائلية.',
+          descFr: 'SUV robuste et spacieux conçu pour les longs trajets et déplacements familiaux.'
+        },
+        {
+          src: 'Capture d’écran_23-11-2026_192131_web.facebook.com.jpeg',
+          category: 'sport',
+          catAr: 'رياضية وفخمة',
+          catFr: 'Sport & Prestige',
+          titleAr: 'فيراري 488 GTB — عرض جانبي وخلفي',
+          titleFr: 'Ferrari 488 GTB — Profil & Arrière',
+          descAr: 'إطلالة مزدوجة تبرز الخطوط الديناميكية للسيارة الرياضية داخل صالة العرض.',
+          descFr: 'Double vue mettant en valeur les lignes aérodynamiques du coupé en showroom.'
+        },
+        {
+          src: 'Capture d’écran_23-11-2026_192230_web.facebook.com.jpeg',
+          category: 'city',
+          catAr: 'سيدان وحضرية',
+          catFr: 'Citadines & Berlines',
+          titleAr: 'رينو كليو 4 — أحمر',
+          titleFr: 'Renault Clio 4 — Rouge',
+          descAr: 'سيارة هاتشباك عملية واقتصادية مثالية للتنقل اليومي داخل برشيد.',
+          descFr: 'Citadine polyvalente et maniable, idéale pour les déplacements quotidiens à Berrechid.'
+        },
+        {
+          src: 'Capture d’écran_23-11-2026_192310_web.facebook.com.jpg',
+          category: 'showroom',
+          catAr: 'صالة العرض',
+          catFr: 'Showroom',
+          titleAr: 'تشكيلة صالة العرض المتنوعة',
+          titleFr: 'Collection Multi-Véhicules Showroom',
+          descAr: 'نظرة شاملة على مجموعة من السيارات المعروضة: فولكس فاجن جولف، أودي A1، رينج روفر، بورش، وبي إم دبليو.',
+          descFr: 'Aperçu de notre parc automobile : Volkswagen Golf, Audi A1, Range Rover, Porsche et BMW.'
+        }
+      ];
+
+      const fleetGridEl = document.getElementById('fleet-grid');
+      const filterBtns = Array.from(document.querySelectorAll('.fleet-filter-btn'));
+      const lightboxEl = document.getElementById('fleet-lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxCategory = document.getElementById('lightbox-category');
+      const lightboxDesc = document.getElementById('lightbox-desc');
+      const lightboxCounter = document.getElementById('lightbox-counter');
+      const lightboxCloseBtn = document.getElementById('lightbox-close');
+      const lightboxPrevBtn = document.getElementById('lightbox-prev');
+      const lightboxNextBtn = document.getElementById('lightbox-next');
+
       let activeFilter = 'all';
-      let visibleItems = fleetItems.slice();
+      let currentFilteredList = [...fleetItems];
       let currentLightboxIndex = 0;
 
-      function getFilteredItems(filter) {
-        if (filter === 'all') return fleetItems.slice();
-        return fleetItems.filter((item) => item.category === filter);
-      }
-
       function renderFleetGrid(filter) {
-        if (!gridEl) return;
-        visibleItems = getFilteredItems(filter);
-        gridEl.innerHTML = visibleItems
-          .map((item, idx) => {
-            const catLabel = currentLang === 'ar' ? item.catAr : item.catFr;
-            const titleLabel = currentLang === 'ar' ? item.titleAr : item.titleFr;
-            const descLabel = currentLang === 'ar' ? item.descAr : item.descFr;
-            const fallback = `https://placehold.co/800x500/131822/C89B54?text=${encodeURIComponent(titleLabel)}`;
+        activeFilter = filter;
+        currentFilteredList = filter === 'all'
+          ? [...fleetItems]
+          : fleetItems.filter((item) => item.category === filter);
 
-            return `
+        if (!fleetGridEl) return;
+        fleetGridEl.innerHTML = '';
+
+        currentFilteredList.forEach((item, idx) => {
+          const title = currentLang === 'ar' ? item.titleAr : item.titleFr;
+          const cat = currentLang === 'ar' ? item.catAr : item.catFr;
+          const desc = currentLang === 'ar' ? item.descAr : item.descFr;
+          const inspectLabel = currentLang === 'ar' ? 'معاينة الصورة' : 'Agrandir';
+
+          const card = document.createElement('article');
+          card.className = 'group rounded-3xl bg-asphalt border border-white/10 hover:border-bronze/55 overflow-hidden transition-all duration-300 flex flex-col justify-between shadow-lg';
+
+          card.innerHTML = `
+            <div>
               <button
                 type="button"
-                data-lightbox-index="${idx}"
-                class="group text-start rounded-2xl bg-asphalt border border-white/10 hover:border-bronze/55 overflow-hidden transition-all shadow-lg flex flex-col cursor-pointer focus:outline-none focus:ring-2 focus:ring-bronze"
+                data-idx="${idx}"
+                class="fleet-card-trigger relative block w-full aspect-[16/11] bg-charcoal overflow-hidden text-start cursor-pointer focus:outline-none"
+                aria-label="${title}"
               >
-                <div class="relative aspect-[16/10] w-full bg-charcoal overflow-hidden">
-                  <img
-                    src="${item.src}"
-                    alt="${titleLabel}"
-                    loading="lazy"
-                    class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                    onerror="this.onerror=null;this.src='${fallback}';"
-                  />
-                  <div class="absolute inset-0 bg-gradient-to-t from-obsidian/75 via-transparent to-transparent"></div>
-                  <span class="absolute top-3 start-3 px-2.5 py-1 rounded-lg bg-obsidian/85 border border-bronze/35 text-[11px] font-semibold text-bronze">
-                    ${catLabel}
-                  </span>
-                </div>
-                <div class="p-4 sm:p-5 space-y-1.5 flex-1">
-                  <h3 class="text-base font-bold text-alabaster group-hover:text-bronze transition-colors">${titleLabel}</h3>
-                  <p class="text-xs sm:text-sm text-slateSteel leading-relaxed">${descLabel}</p>
-                </div>
+                <img
+                  src="${item.src}"
+                  alt="${title}"
+                  loading="lazy"
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x550/131822/C89B54?text=${encodeURIComponent(title)}';"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-obsidian/15 to-transparent opacity-80 group-hover:opacity-65 transition-opacity"></div>
+                <span class="absolute top-3.5 start-3.5 px-3 py-1 rounded-xl bg-obsidian/85 backdrop-blur-md border border-bronze/35 text-bronze text-xs font-semibold">
+                  ${cat}
+                </span>
+                <span class="absolute bottom-3.5 end-3.5 px-3 py-1.5 rounded-xl bg-obsidian/85 backdrop-blur-md border border-white/15 text-alabaster text-xs font-medium inline-flex items-center gap-1.5 group-hover:border-bronze group-hover:text-bronze transition-colors">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 3 21 3 21 9" />
+                    <polyline points="9 21 3 21 3 15" />
+                    <line x1="21" y1="3" x2="14" y2="10" />
+                    <line x1="3" y1="21" x2="10" y2="14" />
+                  </svg>
+                  <span>${inspectLabel}</span>
+                </span>
               </button>
-            `;
-          })
-          .join('');
 
-        gridEl.querySelectorAll('[data-lightbox-index]').forEach((card) => {
-          card.addEventListener('click', () => {
-            const index = Number(card.getAttribute('data-lightbox-index'));
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-alabaster mb-2 group-hover:text-bronze transition-colors">${title}</h3>
+                <p class="text-sm text-slateSteel leading-relaxed">${desc}</p>
+              </div>
+            </div>
+
+            <div class="px-6 pb-5 pt-3 border-t border-white/5 flex items-center justify-between text-xs">
+              <span class="text-slateSteel font-latin">Berrechid • 7C7H+37F</span>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=7C7H%2B37F%2C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%AD%D8%A7%D8%AA%D9%85+%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%8A%2C+Berrechid"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-bronze hover:text-bronzeLight transition-colors"
+              >
+                ${currentLang === 'ar' ? 'زيارة الوكالة ←' : 'Voir en agence →'}
+              </a>
+            </div>
+          `;
+
+          fleetGridEl.appendChild(card);
+        });
+
+        fleetGridEl.querySelectorAll('.fleet-card-trigger').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const index = parseInt(btn.getAttribute('data-idx') || '0', 10);
             openLightbox(index);
           });
         });
@@ -951,52 +1149,38 @@
 
       filterBtns.forEach((btn) => {
         btn.addEventListener('click', () => {
-          activeFilter = btn.getAttribute('data-filter') || 'all';
+          const selectedFilter = btn.getAttribute('data-filter') || 'all';
           filterBtns.forEach((b) => {
-            const isSelected = b === btn;
-            b.classList.toggle('active', isSelected);
-            b.classList.toggle('bg-bronze', isSelected);
-            b.classList.toggle('text-obsidian', isSelected);
-            b.classList.toggle('border-bronze', isSelected);
-            b.classList.toggle('font-bold', isSelected);
-            b.classList.toggle('bg-asphalt', !isSelected);
-            b.classList.toggle('text-alabaster', !isSelected);
-            b.classList.toggle('border-white/10', !isSelected);
-            b.classList.toggle('font-semibold', !isSelected);
+            b.classList.remove('active', 'bg-bronze', 'text-obsidian', 'border-bronze', 'font-bold');
+            b.classList.add('bg-asphalt', 'text-alabaster', 'border-white/10', 'font-semibold');
           });
-          renderFleetGrid(activeFilter);
+          btn.classList.remove('bg-asphalt', 'text-alabaster', 'border-white/10', 'font-semibold');
+          btn.classList.add('active', 'bg-bronze', 'text-obsidian', 'border-bronze', 'font-bold');
+          renderFleetGrid(selectedFilter);
         });
       });
 
-      const lightboxEl = document.getElementById('fleet-lightbox');
-      const lightboxImg = document.getElementById('lightbox-img');
-      const lightboxTitle = document.getElementById('lightbox-title');
-      const lightboxCat = document.getElementById('lightbox-category');
-      const lightboxDesc = document.getElementById('lightbox-desc');
-      const lightboxCounter = document.getElementById('lightbox-counter');
-      const closeBtn = document.getElementById('lightbox-close');
-      const prevBtn = document.getElementById('lightbox-prev');
-      const nextBtn = document.getElementById('lightbox-next');
-
-      function updateLightbox() {
-        if (!visibleItems.length) return;
-        const item = visibleItems[currentLightboxIndex];
-        const catLabel = currentLang === 'ar' ? item.catAr : item.catFr;
-        const titleLabel = currentLang === 'ar' ? item.titleAr : item.titleFr;
-        const descLabel = currentLang === 'ar' ? item.descAr : item.descFr;
+      function updateLightboxContent() {
+        const item = currentFilteredList[currentLightboxIndex];
+        if (!item || !lightboxImg) return;
+        const title = currentLang === 'ar' ? item.titleAr : item.titleFr;
+        const cat = currentLang === 'ar' ? item.catAr : item.catFr;
+        const desc = currentLang === 'ar' ? item.descAr : item.descFr;
 
         lightboxImg.src = item.src;
-        lightboxImg.alt = titleLabel;
-        lightboxCat.textContent = catLabel;
-        lightboxTitle.textContent = titleLabel;
-        lightboxDesc.textContent = descLabel;
-        lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${visibleItems.length}`;
+        lightboxImg.alt = title;
+        if (lightboxTitle) lightboxTitle.textContent = title;
+        if (lightboxCategory) lightboxCategory.textContent = cat;
+        if (lightboxDesc) lightboxDesc.textContent = desc;
+        if (lightboxCounter) {
+          lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${currentFilteredList.length}`;
+        }
       }
 
       function openLightbox(index) {
-        if (!visibleItems.length || !lightboxEl) return;
-        currentLightboxIndex = (index + visibleItems.length) % visibleItems.length;
-        updateLightbox();
+        if (!lightboxEl) return;
+        currentLightboxIndex = index;
+        updateLightboxContent();
         lightboxEl.classList.remove('hidden');
         document.body.style.overflow = 'hidden';
       }
@@ -1007,117 +1191,18 @@
         document.body.style.overflow = '';
       }
 
-      if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
-      if (prevBtn) {
-        prevBtn.addEventListener('click', () => {
-          currentLightboxIndex = (currentLightboxIndex - 1 + visibleItems.length) % visibleItems.length;
-          updateLightbox();
+      if (lightboxCloseBtn) {
+        lightboxCloseBtn.addEventListener('click', closeLightbox);
+      }
+      if (lightboxPrevBtn) {
+        lightboxPrevBtn.addEventListener('click', () => {
+          currentLightboxIndex = (currentLightboxIndex - 1 + currentFilteredList.length) % currentFilteredList.length;
+          updateLightboxContent();
         });
       }
-      if (nextBtn) {
-        nextBtn.addEventListener('click', () => {
-          currentLightboxIndex = (currentLightboxIndex + 1) % visibleItems.length;
-          updateLightbox();
+      if (lightboxNextBtn) {
+        lightboxNextBtn.addEventListener('click', () => {
+          currentLightboxIndex = (currentLightboxIndex + 1) % currentFilteredList.length;
+          updateLightboxContent();
         });
       }
-      if (lightboxEl) {
-        lightboxEl.addEventListener('click', (e) => {
-          if (e.target === lightboxEl) closeLightbox();
-        });
-      }
-
-      document.addEventListener('keydown', (e) => {
-        if (!lightboxEl || lightboxEl.classList.contains('hidden')) return;
-        if (e.key === 'Escape') closeLightbox();
-        if (e.key === 'ArrowLeft') {
-          currentLightboxIndex = (currentLightboxIndex - 1 + visibleItems.length) % visibleItems.length;
-          updateLightbox();
-        }
-        if (e.key === 'ArrowRight') {
-          currentLightboxIndex = (currentLightboxIndex + 1) % visibleItems.length;
-          updateLightbox();
-        }
-      });
-
-      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const parallaxLayers = document.querySelectorAll('.parallax-layer[data-parallax-speed]');
-      if (!prefersReducedMotion && parallaxLayers.length) {
-        let ticking = false;
-        window.addEventListener('scroll', () => {
-          if (!ticking) {
-            window.requestAnimationFrame(() => {
-              const scrollY = window.scrollY || 0;
-              parallaxLayers.forEach((layer) => {
-                const speed = parseFloat(layer.getAttribute('data-parallax-speed') || '0');
-                const offset = Math.round(scrollY * speed);
-                layer.style.transform = `translate3d(0, ${offset}px, 0)`;
-              });
-              ticking = false;
-            });
-            ticking = true;
-          }
-        }, { passive: true });
-      }
-
-      const canvas = document.getElementById('hero-cinematic-canvas');
-      if (canvas && canvas.getContext) {
-        const ctx = canvas.getContext('2d');
-        let width = 0;
-        let height = 0;
-        let rafId = null;
-
-        const trails = Array.from({ length: 14 }, (_, i) => ({
-          yRatio: 0.35 + (i % 7) * 0.08,
-          speed: 0.45 + (i % 5) * 0.16,
-          len: 90 + (i % 4) * 55,
-          alpha: 0.08 + (i % 4) * 0.04,
-          phase: i * 1.1
-        }));
-
-        function resizeCanvas() {
-          const rect = canvas.getBoundingClientRect();
-          width = Math.max(1, Math.floor(rect.width));
-          height = Math.max(1, Math.floor(rect.height));
-          const dpr = Math.min(window.devicePixelRatio || 1, 2);
-          canvas.width = width * dpr;
-          canvas.height = height * dpr;
-          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        }
-
-        function drawFrame(time) {
-          ctx.clearRect(0, 0, width, height);
-          const grad = ctx.createRadialGradient(width * 0.5, height * 0.45, 20, width * 0.5, height * 0.45, Math.max(width, height) * 0.7);
-          grad.addColorStop(0, '#1D2536');
-          grad.addColorStop(1, '#0B0E14');
-          ctx.fillStyle = grad;
-          ctx.fillRect(0, 0, width, height);
-
-          trails.forEach((t, idx) => {
-            const x = ((time * 0.06 * t.speed + t.phase * 140) % (width + t.len * 2)) - t.len;
-            const y = height * t.yRatio + Math.sin(time * 0.0008 + idx) * 10;
-            const lineGrad = ctx.createLinearGradient(x - t.len, y, x, y);
-            lineGrad.addColorStop(0, 'rgba(200, 155, 84, 0)');
-            lineGrad.addColorStop(1, `rgba(200, 155, 84, ${t.alpha})`);
-            ctx.strokeStyle = lineGrad;
-            ctx.lineWidth = 1.5;
-            ctx.beginPath();
-            ctx.moveTo(x - t.len, y);
-            ctx.lineTo(x, y);
-            ctx.stroke();
-          });
-
-          if (!prefersReducedMotion) {
-            rafId = window.requestAnimationFrame(drawFrame);
-          }
-        }
-
-        resizeCanvas();
-        window.addEventListener('resize', resizeCanvas, { passive: true });
-        drawFrame(0);
-      }
-
-      renderFleetGrid('all');
-    })();
-  </script>
-</body>
-</html>

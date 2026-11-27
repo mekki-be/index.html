@@ -1,0 +1,10 @@
+Rename-Item *19173_*.jpeg fleet-01-showroom.jpeg;
+Rename-Item *191722_*.jpeg fleet-02-suv.jpeg;
+Rename-Item *191735_*.jpeg fleet-03-sport.jpeg;
+Rename-Item *191746_*.jpeg fleet-04-sedan.jpeg;
+Rename-Item *191756_*.jpeg fleet-05-suv.jpeg;
+Rename-Item *19186_*.jpeg fleet-06-sport.jpeg;
+Rename-Item *191815_*.jpeg fleet-07-city.jpeg;
+Rename-Item *191826_*.jpeg fleet-08-suv.jpeg;
+Rename-Item *191836_*.jpeg fleet-09-sport.jpeg;
+Rename-Item *191847_*.jpeg fleet-10-city.jpeg
